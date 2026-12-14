@@ -255,6 +255,10 @@ app.get("/.well-known/x402.json", (c) => {
   return c.json(buildX402Manifest(baseUrl, allNetworks, gatewayNetworks, onchainNetworks, payTo));
 });
 
+app.get("/.well-known/402index-verify.txt", (c) =>
+  c.text("40cc14fc1a6119c45800da5e3f7b53b75a9f4d752ff95e0d9c96118952ddb02f", 200, { "Content-Type": "text/plain; charset=utf-8" })
+);
+
 app.get("/.well-known/agent-card.json", (c) => {
   const baseUrl = resolveBaseUrl(c);
   const { allNetworks } = getNetworkSummary(c.env);

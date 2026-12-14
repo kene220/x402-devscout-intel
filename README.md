@@ -49,9 +49,21 @@ An **x402 v2** pay-per-request developer, security, academic, domain, and web-au
 
 ---
 
-## MCP Server (Claude Desktop / Cursor / OpenClaw)
+## MCP Server (Remote Streamable HTTP + Local Stdio)
 
-An official stdio MCP wrapper is included in [`mcp-server/`](./mcp-server/README.md), exposing all 10 paid tools + 1 free info tool with built-in Circle Gateway Nanopayments support.
+Connect directly with **zero local install** via the hosted remote MCP endpoint:
+
+```json
+{
+  "mcpServers": {
+    "devscout-intel": {
+      "url": "https://x402-devscout-intel.xtladf8.workers.dev/mcp"
+    }
+  }
+}
+```
+
+Or run the local stdio MCP wrapper in [`mcp-server/`](./mcp-server/README.md) with automatic Circle Gateway Gasless Nanopayments settlement.
 
 ---
 

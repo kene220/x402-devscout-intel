@@ -3,7 +3,7 @@
   "name": "io.github.kene220/x402-devscout-intel",
   "title": "DevScout & Web Audit Intelligence (x402)",
   "description": "x402 pay-per-call npm/PyPI/crates intel, OSV CVE audit, HN, arXiv, GitHub, DNS, SEO & tech detect.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "websiteUrl": "https://x402-devscout-intel.xtladf8.workers.dev",
   "repository": {
     "url": "https://github.com/kene220/x402-devscout-intel",
@@ -13,6 +13,15 @@
     {
       "type": "streamable-http",
       "url": "https://x402-devscout-intel.xtladf8.workers.dev/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/kene220/x402-devscout-intel/main/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
     }
   ]
 }
